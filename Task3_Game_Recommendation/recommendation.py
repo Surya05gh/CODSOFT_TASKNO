@@ -256,4 +256,4 @@ st.write("It compares game genres and recommends games with similar tags.")
 
 st.write("Our collection currently contains 24 games. More games coming soon!")
 
-
+#website link - https://codsofttaskno-fz6atskbz8p9tdnxoxsfapp.streamlit.app/
